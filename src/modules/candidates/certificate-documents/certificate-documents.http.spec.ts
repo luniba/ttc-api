@@ -72,10 +72,33 @@ describe('GET /admin/candidates/:id/documents/:document/:variant', () => {
     expect((await fetch(`${base}/certificate/a3`)).status).toBe(400);
   });
 
-  it('refuses a course that is neither TEFL nor TESOL', async () => {
-    candidate.course.title = 'A-Level Advanced Football Course';
+  it('refuses a course with no certificate design', async () => {
+    candidate.course.title = 'Swimming Instructor Course';
     try {
       expect((await fetch(`${base}/certificate/print`)).status).toBe(400);
+    } finally {
+      candidate.course.title = 'Advanced 120-Hour TEFL Course';
+    }
+  });
+
+  it.each(['digital', 'print'])(
+    'generates the ISCC certificate (%s) for a sports course',
+    async (variant) => {
+      candidate.course.title = 'A-Level Advanced Football Course';
+      try {
+        const res = await fetch(`${base}/certificate/${variant}`);
+        expect(res.status).toBe(200);
+        expect(res.headers.get('content-type')).toBe('application/pdf');
+      } finally {
+        candidate.course.title = 'Advanced 120-Hour TEFL Course';
+      }
+    },
+  );
+
+  it('refuses a transcript for a sports course', async () => {
+    candidate.course.title = 'A-Level Advanced Basketball Course';
+    try {
+      expect((await fetch(`${base}/transcript/digital`)).status).toBe(400);
     } finally {
       candidate.course.title = 'Advanced 120-Hour TEFL Course';
     }

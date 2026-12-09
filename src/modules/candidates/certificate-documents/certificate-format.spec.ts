@@ -4,6 +4,7 @@ import {
   formatIssueDate,
   printedName,
   courseLabel,
+  certificateDesign,
 } from './certificate-format';
 
 describe('certificate-format', () => {
@@ -23,6 +24,23 @@ describe('certificate-format', () => {
   it('refuses courses that are neither TEFL nor TESOL', () => {
     expect(courseLabel('A-Level Advanced Football Course')).toBeNull();
     expect(courseLabel('Teflon basics')).toBeNull();
+  });
+
+  it('picks the ISCC design for basketball and football courses', () => {
+    expect(certificateDesign('A-Level Advanced Basketball Course')).toEqual({
+      brand: 'iscc',
+      sport: 'BASKETBALL',
+    });
+    expect(certificateDesign('A-Level Advanced Football Course')).toEqual({
+      brand: 'iscc',
+      sport: 'FOOTBALL',
+    });
+    expect(certificateDesign('Advanced 120-Hour TESOL Course')).toEqual({
+      brand: 'council',
+      programme: 'TESOL',
+      label: '120-Hour TESOL',
+    });
+    expect(certificateDesign('Swimming Instructor Course')).toBeNull();
   });
 
   it('formats dates as the designs print them', () => {

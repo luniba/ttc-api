@@ -15,7 +15,8 @@ export class GenerateCertificateDto {
 
   @ApiProperty({
     format: 'uuid',
-    description: 'A TEFL or TESOL course; its title gives the "120-Hour TESOL" wording.',
+    description:
+      'A TEFL, TESOL, basketball or football course; its title gives the wording ("120-Hour TESOL", "BASKETBALL COACH").',
   })
   @IsUUID()
   courseId!: string;
