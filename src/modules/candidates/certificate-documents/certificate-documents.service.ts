@@ -16,7 +16,7 @@ import {
   formatDateOfBirth,
   formatIssueDate,
   printedName,
-  courseLabel,
+  certificateDesign,
 } from './certificate-format';
 
 // src/assets/certificates, copied to dist/assets/certificates by nest-cli.json. Same relative path from both.
@@ -31,18 +31,25 @@ export interface CertificateData {
 }
 
 type FontKey =
-  'garamondItalic' | 'latoBold' | 'latoRegular' | 'helvetica' | 'helveticaBold';
+  | 'garamondItalic'
+  | 'latoBold'
+  | 'latoRegular'
+  | 'helvetica'
+  | 'helveticaBold'
+  | 'openSans'
+  | 'poppinsItalic';
 type Fonts = Partial<Record<FontKey, PDFFont>>;
 
 // One piece of text on a template. Coordinates are PDF points measured from the TOP-left of the
-// page (as the template was measured), y is the text baseline. align 'center' centres on x.
+// page (as the template was measured), y is the text baseline. align 'center' centres on x,
+// 'right' ends the text at x.
 interface TextSlot {
   font: FontKey;
   size: number;
   color: RGB;
   x: number;
   y: number;
-  align: 'left' | 'center';
+  align: 'left' | 'center' | 'right';
   // Text wider than this shrinks to fit, down to minSize; past that it's drawn at minSize.
   maxWidth: number;
   minSize?: number;
@@ -144,6 +151,49 @@ const CERTIFICATE_LAYOUT: Record<
   },
 };
 
+// ISCC (basketball / football coach). Both variants are 842 × 595 pt and differ only in the
+// background, so they share positions. Measured from screenshots of the original design.
+const ISCC_LAYOUT: Record<'name' | 'sport' | 'number' | 'issued', TextSlot> = {
+  name: {
+    font: 'openSans',
+    size: 25.5,
+    color: hex(0x111111),
+    x: 421,
+    y: 307.3,
+    align: 'center',
+    maxWidth: 540,
+    minSize: 14,
+  },
+  // Second line of "has successfully completed the courses required for the / … Certificate."
+  sport: {
+    font: 'poppinsItalic',
+    size: 14.1,
+    color: hex(0x7a7872),
+    x: 421,
+    y: 367.8,
+    align: 'center',
+    maxWidth: 520,
+  },
+  number: {
+    font: 'openSans',
+    size: 10.7,
+    color: hex(0x333333),
+    x: 798.1,
+    y: 538.8,
+    align: 'right',
+    maxWidth: 300,
+  },
+  issued: {
+    font: 'openSans',
+    size: 10.7,
+    color: hex(0x333333),
+    x: 798.1,
+    y: 555.9,
+    align: 'right',
+    maxWidth: 300,
+  },
+};
+
 // 1808 × 2560 pt portrait; both variants share positions.
 const TRANSCRIPT_LAYOUT: Record<
   'name' | 'dob' | 'course' | 'number' | 'issued' | 'programme',
@@ -232,10 +282,15 @@ export class CertificateDocumentsService {
     variant: CertificateVariant,
     data: CertificateData,
   ): Promise<Uint8Array> {
-    const course = courseLabel(data.courseTitle);
-    if (!course) {
+    const design = certificateDesign(data.courseTitle);
+    if (!design) {
       throw new BadRequestException(
-        'Certificates can only be generated for TEFL and TESOL courses.',
+        'Certificates can only be generated for TEFL, TESOL, basketball and football courses.',
+      );
+    }
+    if (design.brand === 'iscc' && document === 'transcript') {
+      throw new BadRequestException(
+        'Basketball and football courses have a certificate only, no transcript.',
       );
     }
     if (!data.certificateNo || !data.issueDate) {
@@ -244,22 +299,33 @@ export class CertificateDocumentsService {
       );
     }
 
-    const pdf = await PDFDocument.load(
-      await this.asset(`${document}-${variant}.pdf`),
-    );
+    const template =
+      design.brand === 'iscc'
+        ? `iscc-certificate-${variant}.pdf`
+        : `${document}-${variant}.pdf`;
+    const pdf = await PDFDocument.load(await this.asset(template));
     pdf.registerFontkit(fontkit);
-    const fonts = await this.embedFonts(pdf, document);
+    const fonts = await this.embedFonts(
+      pdf,
+      design.brand === 'iscc' ? 'iscc' : document,
+    );
     const page = pdf.getPage(0);
     const draw = (slot: TextSlot, text: string) =>
       this.draw(pdf, page, fonts, slot, text);
     const name = printedName(data.passportName);
     const issued = formatIssueDate(data.issueDate);
 
-    if (document === 'certificate') {
+    if (design.brand === 'iscc') {
+      const layout = ISCC_LAYOUT;
+      await draw(layout.name, name);
+      await draw(layout.sport, `${design.sport} COACH Certificate.`);
+      await draw(layout.number, `Certificate Number: ${data.certificateNo}`);
+      await draw(layout.issued, `Date of Issue: ${issued}`);
+    } else if (document === 'certificate') {
       const layout = CERTIFICATE_LAYOUT[variant];
       await draw(
         layout.course,
-        `This certificate has been issued upon completion of ${course.label} course by`,
+        `This certificate has been issued upon completion of ${design.label} course by`,
       );
       await draw(layout.name, name);
       await draw(layout.number, `Certificate Number : ${data.certificateNo}`);
@@ -268,8 +334,8 @@ export class CertificateDocumentsService {
       const layout = TRANSCRIPT_LAYOUT;
       await draw(layout.name, name);
       await draw(layout.dob, formatDateOfBirth(data.dateOfBirth));
-      await draw(layout.programme, `(${course.programme})`);
-      await draw(layout.course, course.label);
+      await draw(layout.programme, `(${design.programme})`);
+      await draw(layout.course, design.label);
       await draw(layout.number, data.certificateNo);
       await draw(layout.issued, issued);
     }
@@ -277,24 +343,41 @@ export class CertificateDocumentsService {
     const label =
       document === 'certificate' ? 'Certificate' : 'Official Transcript';
     pdf.setTitle(`${label} — ${name} — ${data.certificateNo}`);
-    pdf.setAuthor('TESOL TEFL Council');
-    pdf.setCreator('TESOL TEFL Council');
-    pdf.setProducer('TESOL TEFL Council');
+    const issuer =
+      design.brand === 'iscc'
+        ? 'International Sports Coaching Certification'
+        : 'TESOL TEFL Council';
+    pdf.setAuthor(issuer);
+    pdf.setCreator(issuer);
+    pdf.setProducer(issuer);
     return pdf.save();
   }
 
-  // Only what the document uses: the transcript needs Lato Bold for its heading, not Garamond.
+  // Only what the design uses: the transcript needs Lato Bold for its heading, not Garamond.
   private async embedFonts(
     pdf: PDFDocument,
-    document: CertificateDocument,
+    design: CertificateDocument | 'iscc',
   ): Promise<Fonts> {
+    if (design === 'iscc') {
+      // Latin-only files (see assets/certificates/README.md), embedded whole like Garamond below.
+      return {
+        openSans: await pdf.embedFont(
+          await this.asset('fonts/OpenSans-Regular.ttf'),
+          { subset: false },
+        ),
+        poppinsItalic: await pdf.embedFont(
+          await this.asset('fonts/Poppins-Italic.ttf'),
+          { subset: false },
+        ),
+      };
+    }
     const fonts: Fonts = {
       helvetica: await pdf.embedFont(StandardFonts.Helvetica),
       latoBold: await pdf.embedFont(await this.asset('fonts/Lato-Bold.ttf'), {
         subset: true,
       }),
     };
-    if (document === 'certificate') {
+    if (design === 'certificate') {
       fonts.helveticaBold = await pdf.embedFont(StandardFonts.HelveticaBold);
       // Not subset at runtime: pdf-lib's subsetter drops glyphs from this font. The file is already
       // cut down to Latin ranges (see assets/certificates/README.md), so embedding it whole is ~90 KB.
@@ -316,7 +399,7 @@ export class CertificateDocumentsService {
     let font = fonts[slot.font];
     if (!font) throw new Error(`Font ${slot.font} not embedded`);
     // Helvetica only encodes WinAnsi (Latin-1-ish), so "Łukasz" or "Şahin" would throw; the
-    // Garamond file holds Latin only. Fall back to Lato, embedded only when a value needs it.
+    // Garamond / Open Sans / Poppins files hold Latin only. Fall back to Lato, embedded only when a value needs it.
     if (!canEncode(font, text)) {
       fonts.latoRegular ??= await pdf.embedFont(
         await this.asset('fonts/Lato-Regular.ttf'),
@@ -334,7 +417,12 @@ export class CertificateDocumentsService {
       );
 
     const drawnWidth = font.widthOfTextAtSize(text, size);
-    const x = slot.align === 'center' ? slot.x - drawnWidth / 2 : slot.x;
+    const x =
+      slot.align === 'center'
+        ? slot.x - drawnWidth / 2
+        : slot.align === 'right'
+          ? slot.x - drawnWidth
+          : slot.x;
     page.drawText(text, {
       x,
       y: page.getHeight() - slot.y,

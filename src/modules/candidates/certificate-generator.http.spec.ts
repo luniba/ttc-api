@@ -38,7 +38,7 @@ describe('POST /admin/certificates/:document/:variant', () => {
           provide: CandidatesService,
           useValue: {
             courseTitle: (id: string) =>
-              Promise.resolve(titles[id] ?? 'Football'),
+              Promise.resolve(titles[id] ?? 'Swimming Instructor Course'),
           },
         },
       ],
@@ -86,7 +86,22 @@ describe('POST /admin/certificates/:document/:variant', () => {
     ).toBe(400);
   });
 
-  it('refuses a course that is neither TEFL nor TESOL', async () => {
+  it('generates the ISCC certificate for a basketball course', async () => {
+    const basketball = '5c2e8d41-1111-4000-8000-000000000000';
+    titles[basketball] = 'A-Level Advanced Basketball Course';
+    const res = await post('certificate/digital', {
+      ...body,
+      courseId: basketball,
+    });
+    expect(res.status).toBe(200);
+    expect(res.headers.get('content-type')).toBe('application/pdf');
+    expect(
+      (await post('transcript/digital', { ...body, courseId: basketball }))
+        .status,
+    ).toBe(400);
+  });
+
+  it('refuses a course with no certificate design', async () => {
     const other = '9a1d1f2e-0000-4000-8000-000000000000';
     expect(
       (await post('certificate/print', { ...body, courseId: other })).status,

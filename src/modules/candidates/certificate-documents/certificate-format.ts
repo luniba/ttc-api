@@ -32,6 +32,30 @@ export function courseLabel(
   };
 }
 
+export type Sport = 'BASKETBALL' | 'FOOTBALL';
+
+// "A-Level Advanced Basketball Course" → 'BASKETBALL': these get the ISCC (International Sports
+// Coaching Certification) certificate, which has no transcript. Null for any other course.
+export function sportOf(courseTitle: string): Sport | null {
+  const found = /\b(basketball|football)\b/i.exec(courseTitle);
+  return found ? (found[1].toUpperCase() as Sport) : null;
+}
+
+// The design a course's documents use, or null when there's none for it. TEFL/TESOL wins if a
+// title somehow names both.
+export type CertificateDesign =
+  | { brand: 'council'; programme: Programme; label: string }
+  | { brand: 'iscc'; sport: Sport };
+
+export function certificateDesign(
+  courseTitle: string,
+): CertificateDesign | null {
+  const council = courseLabel(courseTitle);
+  if (council) return { brand: 'council', ...council };
+  const sport = sportOf(courseTitle);
+  return sport ? { brand: 'iscc', sport } : null;
+}
+
 // "1998-10-25" → "25/10/1998" (date of birth, as on the transcript).
 export function formatDateOfBirth(day: string): string {
   const [y, m, d] = day.split('-');
