@@ -26,6 +26,7 @@
     "seed:courses": "ts-node src/scripts/seed-courses.ts",
     "import:wp-certificates": "ts-node src/scripts/import-wp-certificates.ts",
     "import:wp-modules": "ts-node src/scripts/import-wp-modules.ts",
+    "import:tesol-180": "ts-node src/scripts/import-tesol-180.ts",
     "test": "jest",
     "test:watch": "jest --watch",
     "test:cov": "jest --coverage"
