@@ -1,0 +1,1066 @@
+{
+ "_source": "TESOL_180_Hour_Course folder: 03_Import_Data/course_content.json (lesson HTML) and 02_Instructor_Only/quiz_bank_with_answers.csv (questions and answers). Generated once; see import-tesol-180.ts.",
+ "courseSlug": "advanced-180-hour-tesol-course",
+ "modules": [
+  {
+   "title": "Module 1: Foundations of TESOL",
+   "content": "<p><strong>Estimated workload:</strong> 10 hours</p>\n<h2>Learning outcomes</h2><ul><li>Explain TESOL contexts.</li><li>Identify teacher responsibilities.</li><li>Describe communicative proficiency.</li><li>Profile learner needs.</li></ul>\n<h2>Study and practice schedule</h2><ul><li>Core study, examples and guided reference reading: 2 h</li><li>Applied lesson exercises and review: 3 h</li><li>Module assignment preparation and submission: 4 h</li><li>Knowledge quiz and corrections: 1 h</li></ul><p>Distribute core study across the three lessons. Read, annotate, work the examples, consult a relevant reference from the course overview, complete the exercises and revise using feedback.</p><h2>Lesson 1.1: What TESOL teachers do</h2><p>TESOL is the field of teaching English to people who use other languages. ESL/EAL often describes learning in an English-using environment, while EFL often describes learning where English is not the main community language. These labels overlap. An adult preparing for hotel work, a child in a bilingual school, and a university student studying academic texts need different goals and materials. The teacher is not simply a source of correct English: they create meaningful opportunities to understand, practise and use it, observe progress, and adjust instruction.</p><p>English is used among speakers from many linguistic backgrounds. An effective teacher values intelligibility and appropriate communication rather than treating one accent as the only valid model. For instance, a learner asking for directions needs to be understood and understand the reply; perfect imitation of a particular accent is not the objective. Teachers model respectful language, monitor participation, protect privacy and avoid unsupported promises about results.</p><h3>Applied activity</h3><p>Compare a hotel receptionist, a newly arrived school student and an online conversation learner. Write two likely communication goals for each and explain how teaching would differ.</p><h2>Lesson 1.2: Language proficiency and learner goals</h2><p>Proficiency is not a single grammar score. A learner may read technical documents well yet struggle to participate in meetings. The Common European Framework of Reference (CEFR) groups language proficiency from A1 and A2 through B1 and B2 to C1 and C2. It supports goal setting through descriptions of what learners can do in communication. Reception involves understanding; production involves creating spoken or written language; interaction involves exchanging messages; mediation involves making information accessible to others, such as summarising instructions.</p><p>Use observable outcomes: instead of &#x27;understand English better&#x27;, try &#x27;ask and answer four questions about opening hours using a shop timetable&#x27;. This outcome specifies a task and evidence. Levels help choose the difficulty of input and the expected output, but a short classroom task alone cannot certify an official level.</p><h3>Applied activity</h3><p>Convert five vague objectives into observable outcomes; label each reception, production, interaction or mediation. Compare your outcomes with the learners&#x27; practical needs.</p><h2>Lesson 1.3: Needs analysis and professionalism</h2><p>Start with needs rather than a favourite textbook. Ask learners about previous experience, goals, situations in which they use English, preferred access arrangements and available study time. Gather a brief writing sample, a conversation and a comprehension task to identify strengths and gaps. Avoid asking for information that is not relevant to learning or sharing a learner&#x27;s private answers publicly.</p><p>Example: a learner says &#x27;I need English for work.&#x27; A follow-up interview reveals that they receive supplier emails and give short delivery updates. The course can prioritise interpreting dates, confirming orders and politely clarifying delays. Set a baseline, choose a small measurable goal, collect evidence again and adapt. Professional boundaries include fair treatment, transparent assessment rules, appropriate communications and following the institution&#x27;s safeguarding process.</p><h3>Applied activity</h3><p>Draft a 10-question needs survey and a five-minute diagnostic conversation. Test them with an adult volunteer or a fictional profile, record strengths and needs, then revise intrusive or unclear questions.</p><h2>Module assignment: Learner profile and goal map</h2><p>Prepare a 600–800-word learner profile from a real consenting adult or fictional case. Include context, three strengths, three needs, four measurable outcomes, and a plan to collect evidence. Submit the survey and baseline task with the report.</p><h3>Success criteria</h3><ul><li>Context and evidence</li><li>specific outcomes</li><li>alignment with needs</li><li>professional ethics</li></ul><h2>Before continuing</h2><ul><li>Complete applied activities and assignment.</li><li>Submit the knowledge check and review feedback.</li><li>Record one teaching implication and one area to practise.</li></ul>",
+   "durationMinutes": 540,
+   "quiz": {
+    "title": "Module 1 Quiz",
+    "durationMinutes": 60,
+    "questions": [
+     {
+      "prompt": "Which goal is most observable?",
+      "options": [
+       "Participate more",
+       "Become fluent",
+       "Understand English",
+       "Ask and answer four timetable questions"
+      ],
+      "correctIndex": 3
+     },
+     {
+      "prompt": "A learner explains a complex notice to a classmate in simpler language. Which mode is prominent?",
+      "options": [
+       "Mediation",
+       "Spelling",
+       "Pronunciation",
+       "Reception only"
+      ],
+      "correctIndex": 0
+     },
+     {
+      "prompt": "What should guide a course's initial priorities?",
+      "options": [
+       "Alphabetical grammar topics",
+       "Learner needs and baseline evidence",
+       "Teacher's favourite book",
+       "Nationality alone"
+      ],
+      "correctIndex": 1
+     },
+     {
+      "prompt": "Which approach values diverse English accents?",
+      "options": [
+       "Prioritise intelligible, appropriate communication",
+       "Require a single accent",
+       "Correct every difference",
+       "Ignore communication"
+      ],
+      "correctIndex": 0
+     },
+     {
+      "prompt": "What is an ethical use of a diagnostic interview?",
+      "options": [
+       "Collect relevant information with permission",
+       "Guarantee fluency",
+       "Publish private answers",
+       "Treat it as an official CEFR certificate"
+      ],
+      "correctIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "title": "Module 2: How Languages Are Learned and Teaching Methods",
+   "content": "<p><strong>Estimated workload:</strong> 12 hours</p>\n<h2>Learning outcomes</h2><ul><li>Explain input, interaction and output.</li><li>Compare major methods.</li><li>Design a communicative task.</li><li>Support motivation and retention.</li></ul>\n<h2>Study and practice schedule</h2><ul><li>Core study, examples and guided reference reading: 3 h</li><li>Applied lesson exercises and review: 4 h</li><li>Module assignment preparation and submission: 4 h</li><li>Knowledge quiz and corrections: 1 h</li></ul><p>Distribute core study across the three lessons. Read, annotate, work the examples, consult a relevant reference from the course overview, complete the exercises and revise using feedback.</p><h2>Lesson 2.1: Conditions that support language learning</h2><p>Learners build language through encounters with meaningful input, attempts to interpret it, interaction and opportunities to produce language. Comprehensible input is understandable with support such as context, gestures, visuals or familiar words. Output helps learners discover what they cannot yet express. Interaction allows clarification, reformulation and feedback. None is a magic formula; teachers combine them based on learner needs.</p><p>A learner hearing &#x27;Could you repeat that?&#x27; in a classroom may understand it when accompanied by a puzzled gesture. Later, during a pair task, they use the phrase to request clarification. The teacher can notice if it works and give a short model if needed. Repeated retrieval over several sessions helps make the phrase more accessible than a single massed drill. Make mistakes safe: learners may avoid using new language if every attempt is interrupted.</p><h3>Applied activity</h3><p>Choose six travel expressions. Create a sequence for first exposure, guided use, genuine interaction and delayed retrieval a week later. Explain what evidence would show progress.</p><h2>Lesson 2.2: Teaching approaches and informed choices</h2><p>Grammar-translation emphasises language analysis and translation; it can be useful for comparison, but alone provides little spontaneous interaction. Direct and audio-lingual approaches emphasise modelling and pattern practice; drills can help build familiarity, but should lead to meaningful use. Communicative language teaching emphasises exchanging meanings. Task-based language teaching starts with a meaningful outcome, such as choosing a meeting time, and uses later language work to improve performance. Presentation–practice–production (PPP) can help organise a new language item, moving from explanation to controlled practice and then freer communication.</p><p>Methods are not mutually exclusive. For a class who must order food, model phrases in context, practise them briefly and then run a role-play where customers have different budgets. If the learners already know the language, begin with the task, observe gaps, and focus on useful language afterwards. The goal is a justified choice, not loyalty to a method.</p><h3>Applied activity</h3><p>Teach the same request phrase using a PPP sequence and a task-first sequence. Ask a peer to compare engagement, clarity, and the opportunity to communicate.</p><h2>Lesson 2.3: Motivation, feedback and learning strategies</h2><p>Motivation changes with confidence, goals, perceived relevance and the learning environment. Increase autonomy by giving meaningful choices and goals that are demanding but achievable. Provide predictable routines, specific praise for strategies and evidence of improvement. Do not assume learners have fixed visual, auditory or kinaesthetic learning styles; offer multiple useful formats based on the task and accessibility needs.</p><p>Teach learning strategies explicitly: infer a word from context; confirm meaning with a dictionary; record a phrase in a personal example; retrieve it without looking; try it in conversation. Feedback during an accuracy practice can be immediate and focused; during a fluency task note recurring issues and discuss them afterwards. Show learners how to self-check instead of becoming dependent on the teacher.</p><h3>Applied activity</h3><p>Design a one-week retrieval log with three review points, a self-check and a motivating real-world goal. Trial the log on ten unfamiliar phrases.</p><h2>Module assignment: Method comparison and task redesign</h2><p>Write 700–900 words comparing two approaches for a group of A2 adult learners preparing for daily errands. Submit a 30-minute communicative activity with materials, interaction patterns, feedback and a retrieval follow-up.</p><h3>Success criteria</h3><ul><li>Accuracy of rationale</li><li>meaningful task outcome</li><li>feasibility</li><li>reflection and follow-up</li></ul><h2>Before continuing</h2><ul><li>Complete applied activities and assignment.</li><li>Submit the knowledge check and review feedback.</li><li>Record one teaching implication and one area to practise.</li></ul>",
+   "durationMinutes": 660,
+   "quiz": {
+    "title": "Module 2 Quiz",
+    "durationMinutes": 60,
+    "questions": [
+     {
+      "prompt": "Which activity most clearly requires communication?",
+      "options": [
+       "Find a mutually available time using different schedules",
+       "Copy a rule",
+       "Repeat one sentence together",
+       "Underline every verb"
+      ],
+      "correctIndex": 0
+     },
+     {
+      "prompt": "Which is an example of comprehensible input?",
+      "options": [
+       "A random word list",
+       "An unsupported advanced lecture",
+       "A spelling score",
+       "A supported dialogue using familiar language and context"
+      ],
+      "correctIndex": 3
+     },
+     {
+      "prompt": "What characterises delayed feedback during fluency work?",
+      "options": [
+       "Grade silently forever",
+       "Interrupt each sentence",
+       "Ignore learning",
+       "Note patterns and discuss them after the task"
+      ],
+      "correctIndex": 3
+     },
+     {
+      "prompt": "Which strategy encourages durable retrieval?",
+      "options": [
+       "Copy each word only",
+       "Read a list once",
+       "Recall phrases without notes at spaced intervals",
+       "Avoid revisiting vocabulary"
+      ],
+      "correctIndex": 2
+     },
+     {
+      "prompt": "In a task-first approach, when can useful language analysis occur?",
+      "options": [
+       "Never",
+       "Only in tests",
+       "After observing performance on the task",
+       "Only before any interaction"
+      ],
+      "correctIndex": 2
+     }
+    ]
+   }
+  },
+  {
+   "title": "Module 3: English Grammar and Language Analysis",
+   "content": "<p><strong>Estimated workload:</strong> 14 hours</p>\n<h2>Learning outcomes</h2><ul><li>Identify sentence elements and tense/aspect.</li><li>Analyse meaning, form and use.</li><li>Diagnose errors.</li><li>Teach grammar in context.</li></ul>\n<h2>Study and practice schedule</h2><ul><li>Core study, examples and guided reference reading: 3 h</li><li>Applied lesson exercises and review: 5 h</li><li>Module assignment preparation and submission: 5 h</li><li>Knowledge quiz and corrections: 1 h</li></ul><p>Distribute core study across the three lessons. Read, annotate, work the examples, consult a relevant reference from the course overview, complete the exercises and revise using feedback.</p><h2>Lesson 3.1: Sentence structure and questions</h2><p>English clauses typically organise a subject and a verb, with objects, complements or adverbials where needed. In &#x27;The manager sent an email yesterday,&#x27; the manager is the subject, sent the verb, an email the object, and yesterday a time adverbial. Word classes describe kinds of words (noun, verb, adjective, adverb, preposition, determiner, pronoun and conjunction), while clause functions describe their roles. A form can have different functions: &#x27;work&#x27; is a noun in &#x27;I have work&#x27; and a verb in &#x27;I work here.&#x27;</p><p>Many questions require an auxiliary before the subject: &#x27;You like tea&#x27; becomes &#x27;Do you like tea?&#x27; With be, invert directly: &#x27;She is ready&#x27; becomes &#x27;Is she ready?&#x27; In the past, did carries tense and the main verb returns to its base form: &#x27;Did you go?&#x27; not &#x27;Did you went?&#x27; Model a question–answer exchange before analysing the pattern.</p><h3>Applied activity</h3><p>Label the words and clause functions in ten original sentences, then transform five statements into affirmative, negative and question forms. Explain any auxiliary changes.</p><h2>Lesson 3.2: Tense, aspect and modality</h2><p>Tense and aspect help speakers locate events in time and show their relationship to duration, completion or another time. Compare &#x27;I work here&#x27; (habit/state), &#x27;I am working now&#x27; (ongoing activity), &#x27;I worked yesterday&#x27; (finished past event), and &#x27;I have worked here since May&#x27; (a past-started situation connected to now). Present perfect uses have/has plus a past participle; simple past uses a past form. Context matters: &#x27;I have lost my key&#x27; may emphasise a present result; &#x27;I lost my key yesterday&#x27; gives a finished past time.</p><p>Modals express meanings such as ability, possibility, permission and obligation. &#x27;You must wear a helmet&#x27; expresses strong obligation, whereas &#x27;You don&#x27;t have to wear a tie&#x27; means there is no obligation. &#x27;You mustn&#x27;t&#x27; means prohibition. Analyse meaning, form and pronunciation before teaching. Check meaning with short questions: for &#x27;You don&#x27;t have to bring lunch&#x27;, ask &#x27;Is bringing lunch necessary?&#x27; (No.) &#x27;Can you bring it if you want?&#x27; (Yes.)</p><h3>Applied activity</h3><p>Create timelines and concept-check questions for four contrasting sentences. Write two authentic contexts for each and identify a likely learner misconception.</p><h2>Lesson 3.3: Teaching grammar and responding to errors</h2><p>Effective grammar teaching connects a form to a communicative purpose. For the past simple, introduce a short weekend story, ask when events happened, highlight regular and irregular forms, give a short controlled choice task, then have pairs interview each other about yesterday. Monitor whether the target form helps communicate meaning. Avoid long explanations that leave no time for practice.</p><p>A language analysis sheet should include target sentence, meaning and use, form, pronunciation, anticipated errors and an appropriate response. For &#x27;She go to work by bus,&#x27; the subject is third-person singular and present simple requires goes. A prompt such as &#x27;She ...?&#x27; can encourage self-correction. If a learner does not know the rule yet, model and practise rather than repeatedly prompt. Distinguish an occasional slip from a persistent developmental pattern. Avoid correcting every feature during meaning-focused tasks.</p><h3>Applied activity</h3><p>Analyse three learner errors: &#x27;I am agree&#x27;, &#x27;He don&#x27;t work here&#x27;, and &#x27;I have seen her yesterday&#x27;. Give a possible reason without assuming the learner&#x27;s first language, a clear model, and a relevant practice activity.</p><h2>Module assignment: Grammar mini-lesson</h2><p>Submit a 45-minute grammar lesson plus a 600-word analysis of present perfect versus past simple, or another tutor-approved contrast. Include meaning/form/pronunciation, four concept-check questions with answers, controlled practice, a communicative task and exit assessment.</p><h3>Success criteria</h3><ul><li>Language accuracy</li><li>explanation and checks</li><li>progression to communication</li><li>feedback and assessment</li></ul><h2>Before continuing</h2><ul><li>Complete applied activities and assignment.</li><li>Submit the knowledge check and review feedback.</li><li>Record one teaching implication and one area to practise.</li></ul>",
+   "durationMinutes": 780,
+   "quiz": {
+    "title": "Module 3 Quiz",
+    "durationMinutes": 60,
+    "questions": [
+     {
+      "prompt": "What is the correct past question?",
+      "options": [
+       "Did you go?",
+       "Were you go?",
+       "Did you went?",
+       "Do you went?"
+      ],
+      "correctIndex": 0
+     },
+     {
+      "prompt": "What does 'You don't have to come' mean?",
+      "options": [
+       "You cannot come",
+       "You are prohibited from coming",
+       "Coming is not necessary",
+       "You must come"
+      ],
+      "correctIndex": 2
+     },
+     {
+      "prompt": "Which sentence connects a past-started situation to now?",
+      "options": [
+       "I am arriving tomorrow.",
+       "I will live here.",
+       "I have lived here since May.",
+       "I lived here in 2018."
+      ],
+      "correctIndex": 2
+     },
+     {
+      "prompt": "A useful concept-check question for 'He used to smoke' is:",
+      "options": [
+       "Do you understand?",
+       "Did he smoke in the past?",
+       "Can you spell smoke?",
+       "What is the auxiliary?"
+      ],
+      "correctIndex": 1
+     },
+     {
+      "prompt": "When a learner produces a persistent unknown form during accurate practice, first consider:",
+      "options": [
+       "Punishment",
+       "Demand an explanation of every rule",
+       "Model and practise the form",
+       "Ignore it forever"
+      ],
+      "correctIndex": 2
+     }
+    ]
+   }
+  },
+  {
+   "title": "Module 4: Vocabulary, Pronunciation and Phonology",
+   "content": "<p><strong>Estimated workload:</strong> 12 hours</p>\n<h2>Learning outcomes</h2><ul><li>Teach word meaning, collocation and register.</li><li>Identify sounds and stress.</li><li>Design vocabulary and pronunciation practice.</li><li>Prioritise intelligibility.</li></ul>\n<h2>Study and practice schedule</h2><ul><li>Core study, examples and guided reference reading: 3 h</li><li>Applied lesson exercises and review: 4 h</li><li>Module assignment preparation and submission: 4 h</li><li>Knowledge quiz and corrections: 1 h</li></ul><p>Distribute core study across the three lessons. Read, annotate, work the examples, consult a relevant reference from the course overview, complete the exercises and revise using feedback.</p><h2>Lesson 4.1: Vocabulary beyond individual words</h2><p>Knowing a word involves its meaning, form, pronunciation, grammatical behaviour, common partners and appropriate contexts. &#x27;Make a decision&#x27; is a conventional collocation; &#x27;do a decision&#x27; is generally not. Chunks such as &#x27;Would you mind ...?&#x27; help learners communicate without assembling every word separately. Register also matters: &#x27;Could you send the file?&#x27; is suitable in many work emails, whereas &#x27;Send it now!&#x27; may be too direct depending on context.</p><p>Select useful vocabulary for the task and level. Introduce a few items in a meaningful context, elicit meaning with a photo or example, clarify form and pronunciation, and provide opportunities to retrieve and use items. Avoid teaching a long list of closely related unfamiliar words all at once. A vocabulary notebook can record a chunk, a model sentence, a pronunciation cue and personal example.</p><h3>Applied activity</h3><p>Build eight vocabulary cards for a workplace task. For each include meaning, a collocation, a model sentence and a retrieval prompt. Exchange cards and test recall after removing the definitions.</p><h2>Lesson 4.2: Speech sounds, stress and intelligibility</h2><p>English spelling and sound do not always correspond directly. The International Phonetic Alphabet (IPA) offers a way to represent sounds. Distinguish /ɪ/ and /iː/ in many accents through words such as ship and sheep. Model the contrast in meaningful phrases, then offer listening discrimination and guided speaking. A minimal pair differs by one sound; the purpose is not to erase an accent, but to help learners hear and produce meaningful contrasts when needed.</p><p>Stress gives prominence to syllables and words. In many English varieties the noun &#x27;record&#x27; stresses the first syllable while the verb &#x27;record&#x27; stresses the second. Sentence stress often highlights information that matters: &#x27;I ordered TEA, not coffee.&#x27; Intonation and rhythm can communicate contrast, attitudes or the organisation of information. There is variation across accents, so avoid absolute rules such as all questions always rising.</p><h3>Applied activity</h3><p>Identify stress patterns in ten common multi-syllable words and mark focus in five short exchanges. Record two versions of each exchange with different focus and compare the intended meanings.</p><h2>Lesson 4.3: Integrating pronunciation with communication</h2><p>Pronunciation work should respond to actual communication needs. In a phone-number task, distinguish numbers such as thirteen and thirty, isolate the sound or stress feature when useful, then repeat the phone exchange with different information. Use listen–notice–practise–communicate rather than an isolated drill only. A learner can be understandable with an accent different from the teacher&#x27;s.</p><p>Vocabulary and pronunciation are connected: when teaching &#x27;reservation&#x27;, model its stress pattern and common phrase &#x27;make a reservation&#x27;. Ask students to say it in a booking scenario. Offer private or pair rehearsal before public performance. Use recording for reflection only with consent and safe storage. Feedback might be &#x27;The booking time was clear; let&#x27;s contrast thirteen and thirty so the listener can confirm correctly.&#x27;</p><h3>Applied activity</h3><p>Design a three-stage pronunciation task using a contrast that affects understanding in a chosen learner context. Include a perception check and a final information gap.</p><h2>Module assignment: Vocabulary and pronunciation resource pack</h2><p>Create a 12-item vocabulary set for a specific level and purpose, two retrieval activities, a 15-minute pronunciation mini-lesson, and an intelligibility check. Explain the choice of target words and speech features in 400–600 words.</p><h3>Success criteria</h3><ul><li>Accurate word knowledge</li><li>contextualisation</li><li>pronunciation accuracy</li><li>meaningful practice</li></ul><h2>Before continuing</h2><ul><li>Complete applied activities and assignment.</li><li>Submit the knowledge check and review feedback.</li><li>Record one teaching implication and one area to practise.</li></ul>",
+   "durationMinutes": 660,
+   "quiz": {
+    "title": "Module 4 Quiz",
+    "durationMinutes": 60,
+    "questions": [
+     {
+      "prompt": "Which entry shows useful collocation?",
+      "options": [
+       "decision the",
+       "decisionly",
+       "do a decision",
+       "make a decision"
+      ],
+      "correctIndex": 3
+     },
+     {
+      "prompt": "What is a minimal pair?",
+      "options": [
+       "Two spellings of one sound",
+       "Two synonyms",
+       "Two long sentences",
+       "Two words differing by one sound"
+      ],
+      "correctIndex": 3
+     },
+     {
+      "prompt": "What is the appropriate primary goal of pronunciation teaching?",
+      "options": [
+       "Intelligibility",
+       "Imitate one accent perfectly",
+       "Avoid all speaking",
+       "Memorise spellings only"
+      ],
+      "correctIndex": 0
+     },
+     {
+      "prompt": "Which activity best integrates vocabulary into communication?",
+      "options": [
+       "Underline every noun",
+       "Use target phrases to book a room with a partner",
+       "Copy a list silently",
+       "Repeat definitions only"
+      ],
+      "correctIndex": 1
+     },
+     {
+      "prompt": "Why teach sentence stress?",
+      "options": [
+       "All words need equal emphasis",
+       "It can highlight important or contrastive information",
+       "Spelling requires it",
+       "All accents sound alike"
+      ],
+      "correctIndex": 1
+     }
+    ]
+   }
+  },
+  {
+   "title": "Module 5: Lesson Planning, Materials and Curriculum Design",
+   "content": "<p><strong>Estimated workload:</strong> 14 hours</p>\n<h2>Learning outcomes</h2><ul><li>Write measurable aims.</li><li>Sequence lessons.</li><li>Anticipate difficulties.</li><li>Adapt materials and create a coherent course.</li></ul>\n<h2>Study and practice schedule</h2><ul><li>Core study, examples and guided reference reading: 3 h</li><li>Applied lesson exercises and review: 5 h</li><li>Module assignment preparation and submission: 5 h</li><li>Knowledge quiz and corrections: 1 h</li></ul><p>Distribute core study across the three lessons. Read, annotate, work the examples, consult a relevant reference from the course overview, complete the exercises and revise using feedback.</p><h2>Lesson 5.1: From needs to learning outcomes</h2><p>Backward planning starts with what learners should be able to do and the evidence that will demonstrate it. For an A2 class, &#x27;By the end, learners can ask for and give a simple direction using a map, with a partner reaching the correct destination&#x27; is stronger than &#x27;teach directions&#x27;. A main aim describes the desired communication; subsidiary aims support it, such as practising prepositions. A personal teaching aim might be to reduce overly long instructions.</p><p>Choose assessment evidence that directly reflects the aim. A directions outcome cannot be demonstrated adequately by a gap-fill alone; learners must exchange directions. Plan support and success indicators: a map, a short phrase bank, a check that the listener identifies the correct destination, and feedback on clarity. Use a realistic scope instead of trying to teach ten unrelated structures in one lesson.</p><h3>Applied activity</h3><p>Take three learner goals from Module 1 and write a main aim, subsidiary aim, success indicator and exit task for each.</p><h2>Lesson 5.2: Sequencing, timing and instructions</h2><p>A lesson plan describes the stage aim, timing, teacher and learner actions, grouping, resources and checks. A 45-minute directions lesson might open with a familiar map (5), model useful phrases (8), check meaning (5), guide practice (7), run an information gap (12), give feedback (5), and finish with an exit task (3). Timings are estimates, not commands; shorten low-priority stages if learners need more communication time.</p><p>Instructions should be short, ordered and supported by demonstration. Instead of &#x27;Work collaboratively in dyads to ascertain...&#x27;, say &#x27;Work with a partner. Don&#x27;t show your map. Ask how to get to the library. You have four minutes.&#x27; Instruction-checking questions (ICQs) check the task: &#x27;Can you show your map?&#x27; (No.) &#x27;How many minutes?&#x27; (Four.) Concept-checking questions (CCQs) check language meaning, not procedure.</p><h3>Applied activity</h3><p>Write a timed plan and exact instructions for an information gap. Include two ICQs, two CCQs, an anticipated timing problem and a workable alternative plan.</p><h2>Lesson 5.3: Selecting, adapting and recycling materials</h2><p>Choose materials that match the target, learner level, readability, cultural context and accessibility. Authentic resources such as menus or notices can be useful, but a difficult real text may need a carefully chosen task, glossary or simplified version. Adapt without distorting important information. Use high-contrast headings, readable type, accessible text and transcripts where suitable. Obtain permission or use licensed resources when sharing material; link rather than copying proprietary content without approval.</p><p>A course plan should connect lessons across time. For hospitality learners, a sequence might progress from greeting and confirming names to handling bookings, clarifying problems and responding to complaints. Recycle language: booking vocabulary reappears in a listening task, an email and a role-play. Use formative results to adjust later lessons. A course does not need to finish every textbook unit if learner needs demand a different route.</p><h3>Applied activity</h3><p>Adapt a public or self-created menu for A1 and B1 learners. Create distinct task demands for each and explain your changes in vocabulary, instructions and accessibility.</p><h2>Module assignment: Four-lesson mini-syllabus</h2><p>Develop a four-lesson sequence for one learner group and a fully timed 45-minute plan for one lesson. Include materials, learner outcomes, assessment evidence, adaptations, anticipated difficulties and fallback activities.</p><h3>Success criteria</h3><ul><li>Alignment</li><li>coherent progression</li><li>practical plan and timings</li><li>appropriate accessible resources</li></ul><h2>Before continuing</h2><ul><li>Complete applied activities and assignment.</li><li>Submit the knowledge check and review feedback.</li><li>Record one teaching implication and one area to practise.</li></ul>",
+   "durationMinutes": 780,
+   "quiz": {
+    "title": "Module 5 Quiz",
+    "durationMinutes": 60,
+    "questions": [
+     {
+      "prompt": "Which is the best observable lesson aim?",
+      "options": [
+       "Improve everything",
+       "Learners can ask for directions and follow a map correctly",
+       "Explain the textbook",
+       "Teach Unit 4"
+      ],
+      "correctIndex": 1
+     },
+     {
+      "prompt": "Which checks task instructions?",
+      "options": [
+       "Do you show your partner the map?",
+       "Does 'must' mean obligation?",
+       "What is a noun?",
+       "Is the past finished?"
+      ],
+      "correctIndex": 0
+     },
+     {
+      "prompt": "Backward planning begins with:",
+      "options": [
+       "Desired outcome and evidence",
+       "Choosing the longest textbook",
+       "Random activities",
+       "Homework length"
+      ],
+      "correctIndex": 0
+     },
+     {
+      "prompt": "What should happen if an authentic text is too difficult?",
+      "options": [
+       "Give it unchanged and penalise learners",
+       "Remove the learning aim",
+       "Adapt task or provide support to match the aim",
+       "Ignore access needs"
+      ],
+      "correctIndex": 2
+     },
+     {
+      "prompt": "Why recycle language across lessons?",
+      "options": [
+       "Strengthen retrieval and transfer",
+       "Eliminate interaction",
+       "Avoid learning new content forever",
+       "Repeat only the exam"
+      ],
+      "correctIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "title": "Module 6: Classroom Management, Instructions and Feedback",
+   "content": "<p><strong>Estimated workload:</strong> 12 hours</p>\n<h2>Learning outcomes</h2><ul><li>Establish routines and rapport.</li><li>Manage grouping and time.</li><li>Monitor learner activity.</li><li>Provide constructive feedback.</li></ul>\n<h2>Study and practice schedule</h2><ul><li>Core study, examples and guided reference reading: 3 h</li><li>Applied lesson exercises and review: 4 h</li><li>Module assignment preparation and submission: 4 h</li><li>Knowledge quiz and corrections: 1 h</li></ul><p>Distribute core study across the three lessons. Read, annotate, work the examples, consult a relevant reference from the course overview, complete the exercises and revise using feedback.</p><h2>Lesson 6.1: A classroom culture for learning</h2><p>Classroom management is the design of conditions in which learning can occur. Clear routines, mutually understood expectations, respectful interactions and predictable transitions prevent many problems. Greet learners, explain the task purpose, signal time remaining and maintain a consistent closing routine. Set norms for turn-taking and respectful disagreement. Avoid public humiliation, and respond privately where possible to recurring disruptive behaviour.</p><p>Teacher talking time should serve learning: concise modelling and explanation are useful, but learners also need substantial opportunities to use English. Silence may reflect thinking time, uncertainty, language difficulty or discomfort rather than laziness. Give preparation time before asking for answers, use pairs before whole-class sharing, and invite participation without forcing personal disclosure.</p><h3>Applied activity</h3><p>Design opening, transition and closing routines for a 45-minute class, then explain how you would respond to late arrival, repeated interruptions and a reluctant speaker without humiliation.</p><h2>Lesson 6.2: Grouping, monitoring and mixed participation</h2><p>Pair work increases opportunities to speak; groups allow more complex collaboration; whole-class work introduces and reviews shared information; individual time allows personal thinking. Choose grouping by purpose. Assign roles when needed: timekeeper, interviewer, note-taker or reporter. Avoid consistently assigning one confident learner as the speaker. Rotate roles and provide sentence starters so participation is achievable.</p><p>Monitoring means gathering evidence, not hovering over each learner or answering every question immediately. During a role-play, listen for whether the task is completed and for repeated language difficulties. Make brief anonymous notes. Intervene when the task has broken down or when help is requested. During controlled practice, check representative answers and support learners who cannot proceed. After a speaking task, use notes to discuss two strengths and one improvement.</p><h3>Applied activity</h3><p>Run an 8-minute pair exchange with volunteers or peers. Record anonymous observations of participation, task success and language. Decide which feedback is needed during and after the activity.</p><h2>Lesson 6.3: Correction and constructive feedback</h2><p>Select correction based on the aim. In an accuracy activity, immediate focused feedback supports the target form. In fluency work, interruption may disrupt the message, so delayed correction is often preferable unless misunderstanding blocks communication. Techniques include a gentle prompt, recast, clarification request, explicit correction, and peer or self-correction. A recast provides a correct reformulation; it can be missed if the learner interprets it only as confirmation.</p><p>Effective feedback identifies evidence and a next step. Instead of &#x27;Good job&#x27; alone, say &#x27;You asked for clarification twice and completed the booking; practise the word order in Can you ...? before the next task.&#x27; Avoid correcting personal identity, accent differences that do not obstruct meaning, or unrelated language during focused tasks. Do not equate confidence with competence.</p><h3>Applied activity</h3><p>Take six examples of spoken or written learner language. Classify the priority, choose a correction technique, write the teacher&#x27;s response, and explain why the response suits the activity.</p><h2>Module assignment: Classroom management casebook</h2><p>Respond to five scenarios: one learner dominates, instructions fail, a learner is repeatedly late, pair work shifts away from the goal, and an error disrupts meaning. Provide preventive actions, an immediate response and a follow-up for each, plus a monitoring sheet.</p><h3>Success criteria</h3><ul><li>Respect and inclusion</li><li>realistic management</li><li>quality of monitoring</li><li>actionable feedback</li></ul><h2>Before continuing</h2><ul><li>Complete applied activities and assignment.</li><li>Submit the knowledge check and review feedback.</li><li>Record one teaching implication and one area to practise.</li></ul>",
+   "durationMinutes": 660,
+   "quiz": {
+    "title": "Module 6 Quiz",
+    "durationMinutes": 60,
+    "questions": [
+     {
+      "prompt": "What is the best use of pair work?",
+      "options": [
+       "Avoid checking learning",
+       "Keep everyone silent",
+       "Replace all explanation",
+       "Increase purposeful learner interaction"
+      ],
+      "correctIndex": 3
+     },
+     {
+      "prompt": "Which feedback provides a next step?",
+      "options": [
+       "Excellent",
+       "Your questions were clear; practise Can you plus base verb next",
+       "Try harder",
+       "Bad English"
+      ],
+      "correctIndex": 1
+     },
+     {
+      "prompt": "What is a recast?",
+      "options": [
+       "A silence rule",
+       "A written exam",
+       "A punishment",
+       "A reformulation using a correct form"
+      ],
+      "correctIndex": 3
+     },
+     {
+      "prompt": "When is immediate intervention during fluency work particularly justified?",
+      "options": [
+       "Whenever any grammar slip occurs",
+       "Whenever an accent differs",
+       "When a misunderstanding blocks interaction",
+       "Never"
+      ],
+      "correctIndex": 2
+     },
+     {
+      "prompt": "How can quieter learners be supported?",
+      "options": [
+       "Assign them no speaking",
+       "Force an instant public response",
+       "Tell them they are lazy",
+       "Give preparation time and structured roles"
+      ],
+      "correctIndex": 3
+     }
+    ]
+   }
+  },
+  {
+   "title": "Module 7: Teaching Listening Skills",
+   "content": "<p><strong>Estimated workload:</strong> 12 hours</p>\n<h2>Learning outcomes</h2><ul><li>Distinguish listening subskills.</li><li>Sequence listening tasks.</li><li>Develop listening strategies.</li><li>Create and assess accessible listening materials.</li></ul>\n<h2>Study and practice schedule</h2><ul><li>Core study, examples and guided reference reading: 3 h</li><li>Applied lesson exercises and review: 4 h</li><li>Module assignment preparation and submission: 4 h</li><li>Knowledge quiz and corrections: 1 h</li></ul><p>Distribute core study across the three lessons. Read, annotate, work the examples, consult a relevant reference from the course overview, complete the exercises and revise using feedback.</p><h2>Lesson 7.1: Listening as an active process</h2><p>Listening involves constructing meaning from sound, context and prior knowledge. Bottom-up processing helps identify sounds, words and grammatical signals; top-down processing uses context and expectations to interpret a message. In &#x27;The train is delayed until six,&#x27; recognising delayed and six supports understanding, while knowledge of train announcements helps predict relevant details. Both processes work together.</p><p>Listening subskills include listening for gist, specific information, detail, inference and speaker purpose. A gist task might ask which service an announcement concerns; a specific-information task asks the departure time. Match task to purpose and avoid testing reading or writing complexity instead of listening. Allow learners to know the task before they hear the text.</p><h3>Applied activity</h3><p>Write one gist, three specific-information and two inference questions for a 90-second announcement. Ensure each question can be answered from the recording or justified inference.</p><h2>Lesson 7.2: A staged listening lesson</h2><p>Pre-listening: establish the situation, activate relevant knowledge and teach only vocabulary essential to the task. While-listening: first use a broad gist task, then a more focused information task, allowing replay where appropriate. Post-listening: compare answers, inspect useful language or apply the information in a related speaking task. Reveal transcripts after purposeful listening unless an access need calls for earlier support.</p><p>Original script: &#x27;Good morning. The library will close at four today because of staff training. Book returns can be placed in the blue box next to the entrance. Tomorrow we open at our usual time, nine o&#x27;clock. If you need help with your account, call the help desk before three.&#x27; Gist: What is changing? (Today&#x27;s closing time.) Details: When does it close? (Four.) Where can books be returned? (Blue box.) Tomorrow&#x27;s opening time? (Nine.)</p><h3>Applied activity</h3><p>Record the script at a clear natural pace or read it aloud to a peer. Run gist and detail tasks, then ask them to explain which words helped. Revise one unclear question.</p><h2>Lesson 7.3: Supporting learners and diagnosing errors</h2><p>If a learner misses an answer, the cause may be unfamiliar vocabulary, sound segmentation, speed, lack of context or overloaded working memory. Instead of simply replaying louder, check what was understood, isolate a short segment, teach a useful feature and let learners listen again in context. Numbers, names and reduced forms may need focused attention.</p><p>Provide accessibility options such as captions or transcripts for learning, readable questions, volume control and pauses. If the specific assessment objective is unaided listening, agree accommodations that preserve the intended construct as far as possible. Do not use caption-supported comprehension as interchangeable evidence for every unaided listening purpose. Use short, level-appropriate recordings, different speakers and contexts over time, while avoiding unnecessary background noise.</p><h3>Applied activity</h3><p>Create two versions of the library announcement task: a supported learning version and an assessment version with a clear rationale. Include a strategy for responding if most learners miss the same answer.</p><h2>Module assignment: Listening resource and lesson</h2><p>Produce a 45-minute listening lesson with an original 90–120-second script and recording or delivery notes. Include a gist task, five detail/inference questions, answer key, post-listening response, accessibility options and a feedback plan.</p><h3>Success criteria</h3><ul><li>Input suitability</li><li>task sequencing</li><li>answer accuracy</li><li>support and follow-up</li></ul><h2>Before continuing</h2><ul><li>Complete applied activities and assignment.</li><li>Submit the knowledge check and review feedback.</li><li>Record one teaching implication and one area to practise.</li></ul>",
+   "durationMinutes": 660,
+   "quiz": {
+    "title": "Module 7 Quiz",
+    "durationMinutes": 60,
+    "questions": [
+     {
+      "prompt": "Which question tests listening for gist?",
+      "options": [
+       "Write every sentence",
+       "What is the fourth word?",
+       "How many vowels occur?",
+       "What is the announcement mainly about?"
+      ],
+      "correctIndex": 3
+     },
+     {
+      "prompt": "Top-down listening draws on:",
+      "options": [
+       "Spelling only",
+       "Handwriting",
+       "Context and prior knowledge",
+       "Pronouncing each letter"
+      ],
+      "correctIndex": 2
+     },
+     {
+      "prompt": "In a typical staged listening lesson, which comes first during listening?",
+      "options": [
+       "An overall comprehension task",
+       "Translate every word",
+       "A grammar test",
+       "A focused dictation"
+      ],
+      "correctIndex": 0
+     },
+     {
+      "prompt": "If many learners miss a time because of sound confusion, a good next step is:",
+      "options": [
+       "Punish the class",
+       "Isolate the relevant sound contrast, then replay in context",
+       "Move directly to an unrelated text",
+       "Supply grades without feedback"
+      ],
+      "correctIndex": 1
+     },
+     {
+      "prompt": "Why provide a clear task before listening?",
+      "options": [
+       "It directs attention toward the intended information",
+       "It replaces listening",
+       "It forces memorisation",
+       "It guarantees perfect answers"
+      ],
+      "correctIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "title": "Module 8: Teaching Speaking and Communicative Interaction",
+   "content": "<p><strong>Estimated workload:</strong> 12 hours</p>\n<h2>Learning outcomes</h2><ul><li>Design fluency and accuracy activities.</li><li>Teach interaction strategies.</li><li>Scaffold speaking.</li><li>Assess communicative success.</li></ul>\n<h2>Study and practice schedule</h2><ul><li>Core study, examples and guided reference reading: 3 h</li><li>Applied lesson exercises and review: 4 h</li><li>Module assignment preparation and submission: 4 h</li><li>Knowledge quiz and corrections: 1 h</li></ul><p>Distribute core study across the three lessons. Read, annotate, work the examples, consult a relevant reference from the course overview, complete the exercises and revise using feedback.</p><h2>Lesson 8.1: Speaking as a purposeful skill</h2><p>Speaking includes production (such as giving a short explanation) and interaction (such as negotiating a decision). Successful communication involves vocabulary and grammar, intelligibility, organisation, turn-taking and sensitivity to the situation. Accuracy is control of language forms; fluency is effective flow and continuity. A learner may speak slowly but successfully, or quickly but unclearly. Make the lesson aim explicit.</p><p>For requesting help, model &#x27;Could you show me where ...?&#x27; and &#x27;Sorry, did you say ...?&#x27; Learners practise briefly and then use them to solve a problem. Useful interaction strategies include asking clarification, confirming information, paraphrasing unknown words, inviting a partner to speak and signalling agreement or disagreement politely.</p><h3>Applied activity</h3><p>Write a dialogue where a visitor misunderstands a direction and resolves it through clarification. Extract six reusable interaction phrases and design a quick practice sequence.</p><h2>Lesson 8.2: Designing meaningful speaking tasks</h2><p>A speaking task should require learners to accomplish an outcome. Information gaps give partners different information; jigsaw tasks combine different pieces; discussions involve choices or reasons; role-plays simulate social situations. Example: Student A has a list of hotel rooms and prices, Student B has requirements and a budget. They must find a suitable room without sharing cards. The teacher checks the chosen room and relevant language.</p><p>Provide enough preparation without scripting every word. Give a phrase bank, model the first exchange, set clear roles and time, and let learners make choices. Repeat the task with a different partner or changed constraints to encourage improvement. Avoid topics that require sharing sensitive personal stories; offer alternative fictional roles.</p><h3>Applied activity</h3><p>Create two separate booking role cards with conflicting information, a success criterion and two follow-up questions. Test whether the task genuinely requires conversation.</p><h2>Lesson 8.3: Supporting and assessing speaking</h2><p>Build confidence through individual planning, pair rehearsal and supportive feedback. For beginners, provide short sentence frames and visual prompts; for stronger learners, add a reason, comparison or polite negotiation. Teach repair strategies so learners can recover from a misunderstanding. Give wait time instead of immediately supplying the word.</p><p>A simple speaking rubric can evaluate task completion, clarity, interaction and language control. Use descriptors rather than vague impressions: &#x27;asks at least one relevant clarification question and responds to the answer&#x27; is observable. During a freer task, note evidence and recurring language issues; after it, discuss examples anonymously. Provide opportunities to retry with feedback, rather than judging solely on a single anxious performance.</p><h3>Applied activity</h3><p>Draft a four-criterion rubric with three levels per criterion. Apply it to two original sample dialogues and compare your ratings with a peer.</p><h2>Module assignment: Communicative speaking lesson</h2><p>Create a 45-minute speaking lesson for a chosen level. Include a model exchange, two different role cards, interaction phrases, scaffolds, a speaking rubric, feedback and a second attempt. Submit a sample learner exchange.</p><h3>Success criteria</h3><ul><li>Communicative purpose</li><li>accessible scaffolding</li><li>interaction quality</li><li>usable rubric and feedback</li></ul><h2>Before continuing</h2><ul><li>Complete applied activities and assignment.</li><li>Submit the knowledge check and review feedback.</li><li>Record one teaching implication and one area to practise.</li></ul>",
+   "durationMinutes": 660,
+   "quiz": {
+    "title": "Module 8 Quiz",
+    "durationMinutes": 60,
+    "questions": [
+     {
+      "prompt": "Which task contains a true information gap?",
+      "options": [
+       "Partners have different schedules and must agree on a meeting",
+       "Read identical answers together",
+       "Copy a dialogue",
+       "Repeat a list"
+      ],
+      "correctIndex": 0
+     },
+     {
+      "prompt": "Which phrase is a clarification strategy?",
+      "options": [
+       "Never mind forever",
+       "You are wrong",
+       "Could you say that again?",
+       "I will not listen"
+      ],
+      "correctIndex": 2
+     },
+     {
+      "prompt": "Which rubric criterion measures task success?",
+      "options": [
+       "Completes the booking using relevant details",
+       "Speaks the fastest",
+       "Uses the teacher's exact accent",
+       "Writes five pages"
+      ],
+      "correctIndex": 0
+     },
+     {
+      "prompt": "What can support a hesitant learner before a discussion?",
+      "options": [
+       "Publicly compare them to others",
+       "Give planning time and pair rehearsal",
+       "Require an immediate solo speech",
+       "Remove speaking opportunities"
+      ],
+      "correctIndex": 1
+     },
+     {
+      "prompt": "What should freer speaking feedback prioritise?",
+      "options": [
+       "Evidence of task success and selected useful improvements",
+       "Only accent imitation",
+       "Volume alone",
+       "Every spelling issue"
+      ],
+      "correctIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "title": "Module 9: Teaching Reading Skills",
+   "content": "<p><strong>Estimated workload:</strong> 12 hours</p>\n<h2>Learning outcomes</h2><ul><li>Differentiate reading subskills.</li><li>Design tasks around texts.</li><li>Teach vocabulary inference.</li><li>Support comprehension and critical reading.</li></ul>\n<h2>Study and practice schedule</h2><ul><li>Core study, examples and guided reference reading: 3 h</li><li>Applied lesson exercises and review: 4 h</li><li>Module assignment preparation and submission: 4 h</li><li>Knowledge quiz and corrections: 1 h</li></ul><p>Distribute core study across the three lessons. Read, annotate, work the examples, consult a relevant reference from the course overview, complete the exercises and revise using feedback.</p><h2>Lesson 9.1: Reading for different purposes</h2><p>Readers adapt their approach to purpose. Skimming gives a general idea; scanning locates particular information such as a price or date; careful reading identifies arguments, sequence and detail. Extensive reading involves reading larger amounts of accessible material for meaning and enjoyment, while intensive reading focuses closely on a text. Learners need practice choosing an efficient approach rather than translating all words.</p><p>Text organisation helps readers predict and locate meaning: headings, bullet points, topic sentences, linking words and reference words. Before reading a timetable, ask what information is likely to appear. During reading, ask for a departure time. Reading for detail can then clarify conditions. Make the task appropriately demanding: an advanced text is not necessarily a good challenge if the task is inaccessible.</p><h3>Applied activity</h3><p>Select a self-written notice. Create a skimming question, three scanning questions, and two detail questions; label the subskill each targets.</p><h2>Lesson 9.2: A staged reading lesson</h2><p>Pre-reading prepares learners through title, context and essential vocabulary. The first reading can establish purpose, followed by detail questions and an evidence check. Post-reading uses information in a realistic task: summarise, compare, respond or make a decision. Ensure questions do not need specialist knowledge beyond the text unless the aim specifically requires it.</p><p>Original text: &#x27;The Green Street Community Centre offers free conversation groups on Tuesday evenings from 6 to 7. Beginners meet in Room 2, and intermediate learners meet in Room 5. Please register by Monday using the online form. If you cannot attend, email the centre before Tuesday afternoon. No textbook is required, but bring a notebook.&#x27; Gist: What is advertised? (Conversation groups.) Scan: Where do beginners meet? (Room 2.) Detail: What should a registered person do if unable to attend? (Email before Tuesday afternoon.)</p><h3>Applied activity</h3><p>Adapt the passage for beginner learners without changing the factual meaning. Create a short post-reading task asking learners to explain the arrangements to a friend.</p><h2>Lesson 9.3: Inference, evidence and inclusive reading</h2><p>Inference combines textual evidence with reasonable background knowledge. If a notice says &#x27;Bring an umbrella; showers are expected,&#x27; the reader can infer rain is likely. Ask &#x27;Which words support your answer?&#x27; to avoid guessing. Teach context clues such as examples, contrasts and definitions; learners should confirm important unfamiliar words when needed rather than assume every clue is reliable.</p><p>Critical reading asks who created the text, its purpose, evidence and missing perspectives. For online sources, encourage checking authorship and corroborating important claims. For accessible reading use clear layouts, meaningful headings, appropriate font sizes, digital text that can be enlarged and alternatives when necessary. Differentiation can change the support or task while retaining the same learning aim.</p><h3>Applied activity</h3><p>Write a short promotional message with one fact and one opinion. Develop questions for evidence, author purpose and an inference, then explain the answers.</p><h2>Module assignment: Reading text and activity pack</h2><p>Produce a 45-minute reading lesson with an original 250–350-word level-appropriate text (shorter if justified for beginners), six comprehension questions across subskills, annotated answer key, vocabulary strategy and a post-reading task.</p><h3>Success criteria</h3><ul><li>Text suitability</li><li>subskill coverage</li><li>text-supported answers</li><li>inclusive transfer task</li></ul><h2>Before continuing</h2><ul><li>Complete applied activities and assignment.</li><li>Submit the knowledge check and review feedback.</li><li>Record one teaching implication and one area to practise.</li></ul>",
+   "durationMinutes": 660,
+   "quiz": {
+    "title": "Module 9 Quiz",
+    "durationMinutes": 60,
+    "questions": [
+     {
+      "prompt": "Which reading subskill locates a specific opening time?",
+      "options": [
+       "Free speaking",
+       "Copying",
+       "Scanning",
+       "Skimming"
+      ],
+      "correctIndex": 2
+     },
+     {
+      "prompt": "Which question tests inference supported by evidence?",
+      "options": [
+       "What is your favourite colour?",
+       "How fast can you copy?",
+       "What is the likely purpose, and which words show this?",
+       "How many letters are there?"
+      ],
+      "correctIndex": 2
+     },
+     {
+      "prompt": "What is extensive reading typically for?",
+      "options": [
+       "Memorise a rule",
+       "Read accessible material in quantity for meaning",
+       "Translate every sentence",
+       "Correct every sound"
+      ],
+      "correctIndex": 1
+     },
+     {
+      "prompt": "Why ask a gist question before detailed questions?",
+      "options": [
+       "To establish its overall meaning",
+       "To grade handwriting",
+       "To avoid comprehension",
+       "To replace the text"
+      ],
+      "correctIndex": 0
+     },
+     {
+      "prompt": "Which is an accessible reading design?",
+      "options": [
+       "Unlabelled links",
+       "Clear headings and legible scalable text",
+       "Only tiny images of text",
+       "Dense decorative fonts"
+      ],
+      "correctIndex": 1
+     }
+    ]
+   }
+  },
+  {
+   "title": "Module 10: Teaching Writing Skills",
+   "content": "<p><strong>Estimated workload:</strong> 12 hours</p>\n<h2>Learning outcomes</h2><ul><li>Explain writing purpose, audience and genre.</li><li>Scaffold the writing process.</li><li>Teach cohesion and register.</li><li>Provide useful writing feedback.</li></ul>\n<h2>Study and practice schedule</h2><ul><li>Core study, examples and guided reference reading: 3 h</li><li>Applied lesson exercises and review: 4 h</li><li>Module assignment preparation and submission: 4 h</li><li>Knowledge quiz and corrections: 1 h</li></ul><p>Distribute core study across the three lessons. Read, annotate, work the examples, consult a relevant reference from the course overview, complete the exercises and revise using feedback.</p><h2>Lesson 10.1: Audience, purpose and genre</h2><p>Writing is communication shaped by purpose, audience and conventions. A text message to a friend may be informal and brief; a workplace email requesting a deadline extension usually needs a greeting, clear purpose, reason and courteous closing. A report organises evidence and recommendations. Teach the features readers need to understand the message, not a single universal format.</p><p>Consider two messages: &#x27;Hey, can&#x27;t make it today. See you tomorrow?&#x27; and &#x27;Dear Ms Rai, I am unable to attend today&#x27;s meeting. Could we reschedule for tomorrow? Kind regards, Mina.&#x27; Both can be effective in suitable relationships. Ask learners to identify tone, purpose and structure, then adapt a message for another audience. Avoid suggesting that longer or more formal always means better.</p><h3>Applied activity</h3><p>Write two messages conveying the same request to different audiences. Mark the changes in greeting, wording, explanation and closing. Identify appropriate register.</p><h2>Lesson 10.2: Process writing and scaffolding</h2><p>A process approach includes planning, drafting, reviewing, revising and editing; these steps may repeat. First clarify the task and audience. Brainstorm or outline ideas, examine a model, produce a draft, seek feedback, and revise content and organisation before checking sentence-level accuracy. A genre approach makes common text features visible; combine genre modelling with process practice.</p><p>For a complaint email, a model may contain situation, problem, consequence, requested resolution and respectful closing. Learners can sort these components, create an outline, draft their own email about a fictional scenario, and peer-review it against the purpose. Offer sentence starters and a word bank for learners needing support, while stronger learners can vary tone and make their own choices.</p><h3>Applied activity</h3><p>Develop a model complaint email of 100–150 words. Label its functions, create an outline and a peer-review checklist including a question about the requested resolution.</p><h2>Lesson 10.3: Coherence, cohesion and feedback</h2><p>Coherence is overall logical sense; cohesion involves language linking ideas, such as reference words and conjunctions. Example: &#x27;The delivery arrived late. As a result, we missed the deadline.&#x27; The connector shows a consequence. Linking words cannot fix a poorly organised message: arrange ideas logically first. Teach learners to use common linking words appropriately rather than insert as many as possible.</p><p>Writing feedback should be selective and aligned to aims. Review whether the message fulfils its purpose, is organised and suits the reader before highlighting a few language patterns. Symbols such as VT for verb tense can guide self-correction if explained and practised. Direct correction may be necessary when learners cannot revise independently. A rubric might evaluate content, organisation, register and language control; provide a chance to resubmit after feedback.</p><h3>Applied activity</h3><p>Draft a weak 120-word workplace email with unclear purpose, weak organisation and three recurring language errors. Annotate it with feedback ordered by priority and write an improved version.</p><h2>Module assignment: Process writing lesson</h2><p>Design a 60-minute writing lesson for a chosen genre and level, with model, planning scaffold, first-draft task, peer review checklist, sample feedback, rubric and revision task. Submit an original model and before/after example.</p><h3>Success criteria</h3><ul><li>Genre authenticity</li><li>process scaffolding</li><li>quality of feedback</li><li>aligned rubric and revision</li></ul><h2>Before continuing</h2><ul><li>Complete applied activities and assignment.</li><li>Submit the knowledge check and review feedback.</li><li>Record one teaching implication and one area to practise.</li></ul>",
+   "durationMinutes": 660,
+   "quiz": {
+    "title": "Module 10 Quiz",
+    "durationMinutes": 60,
+    "questions": [
+     {
+      "prompt": "What determines appropriate register?",
+      "options": [
+       "Teacher preference only",
+       "Number of paragraphs alone",
+       "Audience and purpose",
+       "Longest word"
+      ],
+      "correctIndex": 2
+     },
+     {
+      "prompt": "In process writing, revision follows:",
+      "options": [
+       "Memorising every word",
+       "Only grading",
+       "Drafting and feedback, with possible repetition",
+       "No planning"
+      ],
+      "correctIndex": 2
+     },
+     {
+      "prompt": "Which illustrates cohesion?",
+      "options": [
+       "A font size change",
+       "A page title only",
+       "An unrelated sentence",
+       "As a result linking a cause to a consequence"
+      ],
+      "correctIndex": 3
+     },
+     {
+      "prompt": "What should feedback on a first draft often prioritise?",
+      "options": [
+       "An unrelated grammar point",
+       "Whether purpose and organisation are clear",
+       "Every typo first",
+       "Handwriting alone"
+      ],
+      "correctIndex": 1
+     },
+     {
+      "prompt": "Which activity gives learners an opportunity to improve after feedback?",
+      "options": [
+       "Resubmit a revised draft",
+       "Discard the draft",
+       "Memorise the rubric",
+       "Read a grade only"
+      ],
+      "correctIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "title": "Module 11: Assessment, Testing and Learner Progress",
+   "content": "<p><strong>Estimated workload:</strong> 12 hours</p>\n<h2>Learning outcomes</h2><ul><li>Distinguish assessment purposes.</li><li>Design valid and fair checks.</li><li>Use scoring rubrics.</li><li>Interpret evidence and provide feedback.</li></ul>\n<h2>Study and practice schedule</h2><ul><li>Core study, examples and guided reference reading: 3 h</li><li>Applied lesson exercises and review: 4 h</li><li>Module assignment preparation and submission: 4 h</li><li>Knowledge quiz and corrections: 1 h</li></ul><p>Distribute core study across the three lessons. Read, annotate, work the examples, consult a relevant reference from the course overview, complete the exercises and revise using feedback.</p><h2>Lesson 11.1: Assessment for, as and of learning</h2><p>Diagnostic assessment identifies current strengths and gaps before instruction. Formative assessment gathers evidence during learning to decide what happens next. Summative assessment evaluates achievement after a unit or course. Self- and peer assessment can help learners notice progress and take responsibility. The same activity can serve different purposes depending on how its results are used.</p><p>Example: a short booking role-play before a course identifies learners&#x27; needs. During the course it becomes a formative check; the teacher provides targeted feedback and adjusts practice. At the end it can assess achievement against published criteria. Align evidence with intended performance: a multiple-choice grammar question cannot directly demonstrate ability to sustain a conversation.</p><h3>Applied activity</h3><p>Classify six assessment activities by purpose and explain how each result would change your next teaching decision. Write three observable success criteria for a short role-play.</p><h2>Lesson 11.2: Quality, fairness and scoring</h2><p>Validity concerns whether evidence supports the intended interpretation; reliability concerns consistency; practicality concerns feasibility; fairness concerns unnecessary barriers and consistent opportunity. A speaking assessment scored only for handwriting lacks validity. A rubric with clear descriptors and examples supports more consistent scoring. Use an appropriate number of tasks, clear instructions, accessible formats and agreed accommodations.</p><p>Consider a writing test asking beginners to describe a specialised technical process. If the aim is everyday English, technical knowledge may unfairly affect the score. Choose familiar or adequately supported contexts. Avoid guessing proficiency from a learner&#x27;s nationality, accent or confidence. Maintain privacy, publish marking criteria and explain how disputes or reassessments are handled.</p><h3>Applied activity</h3><p>Review two poorly designed tests and identify validity, consistency and fairness issues. Rewrite one task with clearer instructions and a scoring guide.</p><h2>Lesson 11.3: Using evidence to improve learning</h2><p>An analytic rubric separates criteria: task achievement, organisation or interaction, clarity and language control. Use observable descriptors at several performance levels. Teachers can compare ratings on sample work, discuss differences and agree benchmarks before scoring. Record evidence alongside scores and monitor patterns rather than overinterpreting one attempt.</p><p>Feedback can include a strength, priority for improvement and specific action. For example, &#x27;You included all booking details. Practise checking back the date before confirming. Repeat with a different booking card.&#x27; If many learners miss the same item, examine the teaching and the item wording before concluding learners did not study. Track progress over time using comparable tasks and be transparent about limitations.</p><h3>Applied activity</h3><p>Build a four-criterion scoring rubric for a task from an earlier module, apply it to two sample responses, and produce a feedback note and reteaching plan.</p><h2>Module assignment: Assessment blueprint</h2><p>Submit a assessment plan for a four-lesson course, including diagnostic, two formative checks, a summative task, instructions, an analytic rubric, an original sample response with scoring, feedback and a reassessment plan.</p><h3>Success criteria</h3><ul><li>Construct alignment</li><li>fairness and consistency</li><li>practical scoring</li><li>evidence-based follow-up</li></ul><h2>Before continuing</h2><ul><li>Complete applied activities and assignment.</li><li>Submit the knowledge check and review feedback.</li><li>Record one teaching implication and one area to practise.</li></ul>",
+   "durationMinutes": 660,
+   "quiz": {
+    "title": "Module 11 Quiz",
+    "durationMinutes": 60,
+    "questions": [
+     {
+      "prompt": "Which assessment primarily informs the next teaching step?",
+      "options": [
+       "Formative",
+       "Summative certificate only",
+       "Random guessing",
+       "Attendance"
+      ],
+      "correctIndex": 0
+     },
+     {
+      "prompt": "Which concern is about whether a task measures the intended ability?",
+      "options": [
+       "Printing",
+       "Timing alone",
+       "Reliability",
+       "Validity"
+      ],
+      "correctIndex": 3
+     },
+     {
+      "prompt": "How can scorer consistency be improved?",
+      "options": [
+       "Reward favourite students",
+       "Change marks randomly",
+       "Hide the criteria",
+       "Use shared rubrics and benchmark samples"
+      ],
+      "correctIndex": 3
+     },
+     {
+      "prompt": "What assessment directly measures conversation ability?",
+      "options": [
+       "Course attendance",
+       "A purposeful spoken interaction",
+       "Spelling multiple choice only",
+       "Handwriting"
+      ],
+      "correctIndex": 1
+     },
+     {
+      "prompt": "If most learners miss one item, the teacher should:",
+      "options": [
+       "Ignore the pattern",
+       "Assume laziness",
+       "Review instruction and item clarity before drawing conclusions",
+       "Lower every grade without review"
+      ],
+      "correctIndex": 2
+     }
+    ]
+   }
+  },
+  {
+   "title": "Module 12: Teaching Young Learners and Inclusive Multilevel Classes",
+   "content": "<p><strong>Estimated workload:</strong> 12 hours</p>\n<h2>Learning outcomes</h2><ul><li>Adapt for developmental needs.</li><li>Differentiate tasks.</li><li>Apply inclusion and safeguarding principles.</li><li>Support participation without stereotyping.</li></ul>\n<h2>Study and practice schedule</h2><ul><li>Core study, examples and guided reference reading: 3 h</li><li>Applied lesson exercises and review: 4 h</li><li>Module assignment preparation and submission: 4 h</li><li>Knowledge quiz and corrections: 1 h</li></ul><p>Distribute core study across the three lessons. Read, annotate, work the examples, consult a relevant reference from the course overview, complete the exercises and revise using feedback.</p><h2>Lesson 12.1: Teaching children and adolescents</h2><p>Young learners need age-appropriate tasks, clear routines, meaningful repetition and opportunities to use language in play, stories, songs or projects where suitable. Attention and learning needs vary across individuals and ages. A picture-based story with repeated phrases may engage younger children; adolescents may respond to meaningful decisions, collaborative projects and relevant interests. Neither group should be treated as homogeneous.</p><p>For teaching classroom objects, model phrases with real objects, use a short guessing game, pair learners to request items, then have them draw or label objects. Alternate activity types as needed, and use brief instructions and demonstrations. Avoid adult assumptions about literacy, abstract grammar terminology or constant competition. Assess through age-appropriate evidence such as choosing the right item, responding to a question or completing a simple task.</p><h3>Applied activity</h3><p>Plan a 20-minute activity for ages 8–10 and an adaptation for ages 13–15 using the same language goal. Justify changes in instructions, materials and autonomy.</p><h2>Lesson 12.2: Inclusion, differentiation and multilingual resources</h2><p>Differentiation changes support, pace, challenge or response format to help learners achieve an appropriate target. In a mixed-level class, beginners may use phrase cards for a booking role-play while more advanced learners negotiate an alternative when no room is available. All learners participate in the communicative purpose. Flexible grouping avoids permanently labelling learners.</p><p>Learners may use familiar languages strategically to clarify meaning, compare structures, plan ideas and support participation. Encourage English use when it serves the objective while respecting multilingual identities. Accessibility may include visual supports, captions, readable materials, written instructions, seating choices and agreed adjustments. Ask about individual needs sensitively; do not diagnose disabilities or assume a particular support suits everyone.</p><h3>Applied activity</h3><p>Adapt a mixed-level directions task with two levels of language support, a stretch challenge, accessible instructions and options for demonstrating learning.</p><h2>Lesson 12.3: Safeguarding, wellbeing and teacher boundaries</h2><p>Work with children requires clear institutional procedures and compliance with applicable local rules. Use approved communication channels, age-appropriate materials and safe supervision. Do not request unnecessary personal details, share images or recordings without appropriate permission, or arrange private contact outside approved processes. If a concern arises, follow the designated safeguarding reporting route; do not promise secrecy, investigate alone or make unsupported accusations.</p><p>An inclusive climate challenges bullying and discriminatory language, uses respectful names and avoids activities that pressure learners to disclose trauma, health details or family circumstances. Give fictional alternatives for personal topics. Teachers should know the limits of their role and seek qualified support for issues beyond language instruction. In online learning, apply the organisation&#x27;s privacy, recording and supervision rules.</p><h3>Applied activity</h3><p>Draft six classroom norms and a response pathway for a hypothetical disclosure or bullying incident. Mark which decisions require the institution&#x27;s policy and designated safeguarding lead.</p><h2>Module assignment: Inclusive teaching case and lesson</h2><p>Create an age-appropriate 40-minute lesson for a mixed-level group with two support options, one stretch task, accessible materials, monitoring, and a safeguarding/privacy checklist. Include a 500-word rationale and a fictional case response.</p><h3>Success criteria</h3><ul><li>Developmental appropriateness</li><li>meaningful differentiation</li><li>inclusive access</li><li>sound boundaries and escalation</li></ul><h2>Before continuing</h2><ul><li>Complete applied activities and assignment.</li><li>Submit the knowledge check and review feedback.</li><li>Record one teaching implication and one area to practise.</li></ul>",
+   "durationMinutes": 660,
+   "quiz": {
+    "title": "Module 12 Quiz",
+    "durationMinutes": 60,
+    "questions": [
+     {
+      "prompt": "What is a good approach for younger learners?",
+      "options": [
+       "Short meaningful activities with routines and repetition",
+       "Public humiliation",
+       "Long unsupported lectures",
+       "Adult-only topics"
+      ],
+      "correctIndex": 0
+     },
+     {
+      "prompt": "What is differentiation?",
+      "options": [
+       "Separate learners forever",
+       "Adjust support or challenge for learner needs",
+       "Remove objectives",
+       "Give identical support regardless of need"
+      ],
+      "correctIndex": 1
+     },
+     {
+      "prompt": "If a safeguarding concern is disclosed, what is the appropriate response?",
+      "options": [
+       "Promise absolute secrecy",
+       "Post the story publicly",
+       "Follow the designated institutional reporting process",
+       "Investigate alone"
+      ],
+      "correctIndex": 2
+     },
+     {
+      "prompt": "Which design supports inclusion?",
+      "options": [
+       "Use inaccessible worksheets",
+       "Assume all learners need the same format",
+       "Force private disclosures",
+       "Offer readable instructions and appropriate support options"
+      ],
+      "correctIndex": 3
+     },
+     {
+      "prompt": "How can familiar languages be used constructively?",
+      "options": [
+       "To rank learners by nationality",
+       "For all tasks regardless of goals",
+       "Never under any circumstances",
+       "Strategically to clarify or plan while supporting English communication"
+      ],
+      "correctIndex": 3
+     }
+    ]
+   }
+  },
+  {
+   "title": "Module 13: Online TESOL, English for Specific Purposes and Professional Development",
+   "content": "<p><strong>Estimated workload:</strong> 14 hours</p>\n<h2>Learning outcomes</h2><ul><li>Design accessible online learning.</li><li>Analyse workplace and academic needs.</li><li>Adapt specialised materials.</li><li>Evaluate resources and build a development plan.</li></ul>\n<h2>Study and practice schedule</h2><ul><li>Core study, examples and guided reference reading: 3 h</li><li>Applied lesson exercises and review: 5 h</li><li>Module assignment preparation and submission: 5 h</li><li>Knowledge quiz and corrections: 1 h</li></ul><p>Distribute core study across the three lessons. Read, annotate, work the examples, consult a relevant reference from the course overview, complete the exercises and revise using feedback.</p><h2>Lesson 13.1: Online and blended English teaching</h2><p>Online lessons can be synchronous (live interaction) or asynchronous (activities completed at different times). A blended sequence can introduce vocabulary in a short self-study task, use a live session for interaction, and provide a follow-up writing task. Match tools to learning purpose: shared documents for collaborative writing, polls for quick checks, breakout rooms for pair speaking, and recorded examples for review where consent and policy permit.</p><p>Online teaching needs especially clear written and spoken instructions, a model, a time limit, and a plan when technology fails. For a pair activity, provide roles and an output to submit. Monitor groups where platform features and safeguarding allow. Offer low-bandwidth alternatives such as downloadable text and audio, captions, and a clear deadline. Avoid assuming all learners have reliable devices, privacy or access. Maintain a professional boundary and protect personal data.</p><h3>Applied activity</h3><p>Convert a 45-minute in-person lesson to a blended format. Specify asynchronous preparation, live task, feedback, fallback if video fails, and an accessible submission option.</p><h2>Lesson 13.2: English for Specific Purposes (ESP) and academic contexts</h2><p>ESP starts with the communication demands of a specific context, such as hospitality, business, healthcare-related reception or technology support. Avoid presenting specialised content beyond your expertise as professional training. Conduct a needs analysis with learners and, when appropriate, workplace representatives. Identify frequent tasks, texts, vocabulary, register and consequences of misunderstanding. For academic English, focus on relevant reading, summarising, discussion and writing conventions, including responsible attribution.</p><p>For hotel staff, priority tasks may be confirming dates, explaining facilities and handling complaints. A useful simulation includes a booking record, guest requirements and a polite clarification strategy. Materials should reflect realistic communication without exposing real customer information. Use fictional records or legally shareable examples. Assess successful task performance rather than memorisation of an unrelated word list.</p><h3>Applied activity</h3><p>Choose hospitality, IT support or academic English. Draft a needs interview, identify five communication tasks and design a role-play or writing task with a success criterion.</p><h2>Lesson 13.3: Reflective and responsible professional development</h2><p>Effective teachers collect evidence about their practice, reflect and make purposeful changes. A simple cycle is plan, teach, observe, reflect, adjust. Record what learners actually did, not just what the teacher planned. Peer observation can focus on one question, such as whether instructions enabled learners to start independently. Ask for specific feedback and choose one manageable next step.</p><p>Digital and AI-generated materials can save preparation time, but teachers must check accuracy, level, bias, copyright, privacy and alignment before use. Never upload identifiable learner information to an unapproved tool. An inaccurate generated example should be revised or rejected. Maintain a portfolio of lesson plans, anonymised evidence, feedback and reflections. Explore credible professional resources and avoid claiming qualifications or endorsements not received.</p><h3>Applied activity</h3><p>Create a quality checklist for a digital lesson resource, review a self-created or publicly available sample, and write a 90-day professional development plan with two measurable goals.</p><h2>Module assignment: Online ESP mini-course</h2><p>Design a three-session online or blended mini-course for a specific learner group. Submit the needs analysis, outcomes, original materials for one lesson, assessment, low-bandwidth fallback, digital privacy checks, and a professional-development reflection.</p><h3>Success criteria</h3><ul><li>Specific needs alignment</li><li>accessible technology design</li><li>meaningful assessment</li><li>professional resource review</li></ul><h2>Before continuing</h2><ul><li>Complete applied activities and assignment.</li><li>Submit the knowledge check and review feedback.</li><li>Record one teaching implication and one area to practise.</li></ul>",
+   "durationMinutes": 780,
+   "quiz": {
+    "title": "Module 13 Quiz",
+    "durationMinutes": 60,
+    "questions": [
+     {
+      "prompt": "Which is asynchronous learning?",
+      "options": [
+       "A face-to-face role-play",
+       "A live video discussion",
+       "A self-paced task submitted later",
+       "A live telephone call"
+      ],
+      "correctIndex": 2
+     },
+     {
+      "prompt": "ESP course priorities should be based on:",
+      "options": [
+       "Random grammar order",
+       "Only textbook length",
+       "Real communication demands and learner needs",
+       "Accent stereotypes"
+      ],
+      "correctIndex": 2
+     },
+     {
+      "prompt": "Before using AI-created learner materials, a teacher should:",
+      "options": [
+       "Review accuracy, suitability, bias and privacy",
+       "Publish unverified output",
+       "Upload private student records",
+       "Assume perfect accuracy"
+      ],
+      "correctIndex": 0
+     },
+     {
+      "prompt": "Which is a useful online fallback?",
+      "options": [
+       "Require expensive equipment",
+       "Ignore low bandwidth",
+       "Provide downloadable instructions and alternative submission",
+       "Cancel learning indefinitely"
+      ],
+      "correctIndex": 2
+     },
+     {
+      "prompt": "What makes reflection useful?",
+      "options": [
+       "Avoid feedback",
+       "Use evidence of learner performance to guide a change",
+       "Collect certificates only",
+       "Describe only the plan"
+      ],
+      "correctIndex": 1
+     }
+    ]
+   }
+  },
+  {
+   "title": "Module 14: Teaching Practice, Portfolio and Final Certification Assessment",
+   "content": "<p><strong>Estimated workload:</strong> 20 hours</p>\n<h2>Learning outcomes</h2><ul><li>Plan, deliver and evaluate lessons.</li><li>Collect evidence ethically.</li><li>Respond to mentor feedback.</li><li>Demonstrate integrated TESOL competence.</li></ul>\n<h2>Study and practice schedule</h2><ul><li>Core study &amp; planning guidance: 2 h</li><li>Directed lesson observation (3 × 60 min): 3 h</li><li>Practicum planning and rehearsal: 4 h</li><li>Observed real-learner delivery (4 × 45 min): 3 h</li><li>Mentor feedback and reflection: 3 h</li><li>Portfolio and final case analysis: 4 h</li><li>Module quiz and final knowledge exam: 1 h</li></ul><h2>Lesson 14.1: Observation and planning for teaching practice</h2><p>Observation helps trainees see how decisions affect learning. Before observing, choose a focus such as instructions, interaction or feedback. During observation, record observable actions and learner responses without attaching judgement to individuals. Separate evidence (&#x27;three pairs asked for the instruction again&#x27;) from interpretation (&#x27;the instruction may have been unclear&#x27;). Afterward, identify an alternative and a question for the instructor.</p><p>Prepare for practicum by profiling the learners, defining outcomes, analysing target language, designing materials and planning assessment. Anticipate practical issues and accessibility needs. A mentor should review plans before assessed delivery. Use appropriately supervised adult learners for the practicum unless the provider has suitable child safeguarding arrangements; obtain permissions for any observation or recording. Simulations are rehearsal, not automatically assessed real-learner teaching.</p><h3>Applied activity</h3><p>Observe three 60-minute lessons in person or via provider-approved recordings. Complete an observation form for each, extract three techniques and identify two questions to discuss with your mentor.</p><h2>Lesson 14.2: Teaching, feedback and improvement</h2><p>Deliver four 45-minute lessons to English learners at suitable levels under qualified mentor observation. Plan a range of language and skills objectives across the lessons. Each lesson should have a clear main aim and a task that gives evidence of achievement. Use feedback from prior observations to make a specific change. In each session, collect anonymous outcome data, monitor participation and adapt when learners struggle.</p><p>After teaching, identify what happened, what evidence supports the conclusion, and what should change. Example: of eight learners, six completed the booking correctly but four needed reminders to clarify dates. Next time, demonstrate a clarification sequence before the information gap and compare the outcomes. A mentor evaluates planning, language accuracy, facilitation, feedback, assessment and professionalism using the provided rubric.</p><h3>Applied activity</h3><p>Rehearse key instructions with a peer; teach four assessed 45-minute sessions. Submit the mentor&#x27;s feedback and an evidence-based reflection for each; revise the next lesson accordingly.</p><h2>Lesson 14.3: Portfolio and professional readiness</h2><p>A professional portfolio demonstrates the connection between theory and practice. Organise evidence: learner profile, course goals, grammar analysis, vocabulary resource, receptive and productive skill lesson plans, assessment blueprint, inclusive adaptations, observation logs, practicum plans, mentor evaluations and reflections. Remove personally identifying learner details unless specifically authorised and necessary.</p><p>Complete an independently written final case analysis: a mixed A2 adult group needs English for workplace bookings, but attendance varies and some learners have low bandwidth. Design a four-lesson response, explain the language focus, assessment evidence, adaptations and feedback. Compare alternative choices and justify your plan. The final review is not only a quiz score; trainees must demonstrate safe, ethical and effective practice. A provider should confirm the evidence and issue only the certificate it is authorised to issue.</p><h3>Applied activity</h3><p>Assemble your portfolio, audit every artifact for alignment and privacy, then explain three measurable development goals in a short mentor review meeting.</p><h2>Module assignment: Final teaching portfolio and integrated case assessment</h2><p>Submit the four lesson plans, observation logs, mentor-scored teaching reports, four 250-word reflections, previous assignment evidence, and a 900–1,200-word final case analysis. Complete the mentor review. See Instructor Guide for practicum criteria, exam and completion conditions.</p><h3>Success criteria</h3><ul><li>Planning and analysis</li><li>teaching and interaction</li><li>evidence-based assessment</li><li>reflective professionalism</li></ul><h2>Before continuing</h2><ul><li>Complete applied activities and assignment.</li><li>Submit the knowledge check and review feedback.</li><li>Record one teaching implication and one area to practise.</li></ul>",
+   "durationMinutes": 1140,
+   "quiz": {
+    "title": "Module 14 Quiz",
+    "durationMinutes": 15,
+    "questions": [
+     {
+      "prompt": "What distinguishes observation evidence from interpretation?",
+      "options": [
+       "Evidence is what happened; interpretation is an explanation of it",
+       "They are identical",
+       "Interpretation is always a fact",
+       "Evidence means only opinions"
+      ],
+      "correctIndex": 0
+     },
+     {
+      "prompt": "What should a trainee do before assessed teaching?",
+      "options": [
+       "Skip preparation",
+       "Teach without consent",
+       "Have the plan reviewed by a mentor",
+       "Guarantee results"
+      ],
+      "correctIndex": 2
+     },
+     {
+      "prompt": "Which is the strongest sign of improvement?",
+      "options": [
+       "A longer lesson plan only",
+       "A confident claim",
+       "A documented teaching adjustment followed by better learner evidence",
+       "More slides"
+      ],
+      "correctIndex": 2
+     },
+     {
+      "prompt": "What belongs in a portfolio?",
+      "options": [
+       "Private learner contact lists",
+       "Anonymised work, plans, feedback and reflections",
+       "Unapproved learner photos",
+       "Unverified accreditation claims"
+      ],
+      "correctIndex": 1
+     },
+     {
+      "prompt": "Can peer rehearsal alone be reported as supervised real-learner practice?",
+      "options": [
+       "No",
+       "Only if the video is long",
+       "Yes, always",
+       "Only if the trainee scores well on a quiz"
+      ],
+      "correctIndex": 0
+     }
+    ]
+   }
+  }
+ ],
+ "finalExam": {
+  "title": "Final Knowledge Exam",
+  "durationMinutes": 45,
+  "questions": [
+   {
+    "prompt": "A learner can understand technical manuals but struggles to explain a fault to a colleague. What is the best priority?",
+    "options": [
+     "A workplace speaking and clarification task",
+     "More manual reading only",
+     "A general spelling course",
+     "An unrelated grammar exam"
+    ],
+    "correctIndex": 0
+   },
+   {
+    "prompt": "An A1 learner is listening for a bus departure time. Which task is best aligned?",
+    "options": [
+     "Explain the entire tense system",
+     "Write a 500-word summary",
+     "Identify the time from a short announcement",
+     "Transcribe every word"
+    ],
+    "correctIndex": 2
+   },
+   {
+    "prompt": "A teacher wants learners to distinguish mustn't from don't have to. Which pair of meanings is accurate?",
+    "options": [
+     "Past versus future",
+     "Question versus statement",
+     "Ability versus inability",
+     "Prohibition versus absence of obligation"
+    ],
+    "correctIndex": 3
+   },
+   {
+    "prompt": "A booking role-play uses identical information cards. How should the teacher improve it?",
+    "options": [
+     "Give partners different information so they must ask and clarify",
+     "Remove speaking",
+     "Print a longer identical card",
+     "Ask students to memorise the script"
+    ],
+    "correctIndex": 0
+   },
+   {
+    "prompt": "A learner writes a complaint email with no clear request. What is the most useful first feedback?",
+    "options": [
+     "Give a score only",
+     "Ask them to specify the resolution they want",
+     "Demand a longer greeting",
+     "Correct every comma"
+    ],
+    "correctIndex": 1
+   },
+   {
+    "prompt": "During a fluency task, a learner makes an isolated tense error but the partner understands. What is an appropriate response?",
+    "options": [
+     "Penalise the learner publicly",
+     "End the task",
+     "Note it if relevant and address patterns after the task",
+     "Stop the conversation immediately for a lecture"
+    ],
+    "correctIndex": 2
+   },
+   {
+    "prompt": "Which observable aim is appropriate for a directions lesson?",
+    "options": [
+     "Listen to the teacher",
+     "Learners can ask for and follow directions to a place on a map",
+     "Become advanced speakers",
+     "Teach all prepositions"
+    ],
+    "correctIndex": 1
+   },
+   {
+    "prompt": "A learner misses 'thirteen' and hears 'thirty'. What is an effective targeted activity?",
+    "options": [
+     "Only copy the numbers",
+     "Give no feedback",
+     "Contrast the number stress patterns and use them in a new exchange",
+     "Ask them to speak faster"
+    ],
+    "correctIndex": 2
+   },
+   {
+    "prompt": "A speaking task is scored primarily by correct written spelling. Which quality is threatened?",
+    "options": [
+     "Validity",
+     "Paper quality",
+     "Convenience only",
+     "Class length"
+    ],
+    "correctIndex": 0
+   },
+   {
+    "prompt": "A trainee sees three pairs begin a task incorrectly. What is the best first reflection?",
+    "options": [
+     "Learners are lazy",
+     "The room is too small for all tasks",
+     "Check instruction clarity and the demonstration against the evidence",
+     "Never use pair work"
+    ],
+    "correctIndex": 2
+   },
+   {
+    "prompt": "Which alternative supports an online learner with poor connectivity?",
+    "options": [
+     "Downloadable instructions and audio with an alternative submission",
+     "No task access",
+     "Mandatory high-definition video",
+     "Longer live video"
+    ],
+    "correctIndex": 0
+   },
+   {
+    "prompt": "Which response is appropriate if a child shares a safeguarding concern?",
+    "options": [
+     "Promise secrecy",
+     "Investigate alone",
+     "Post it to a public group",
+     "Follow the institution's designated safeguarding process"
+    ],
+    "correctIndex": 3
+   },
+   {
+    "prompt": "In an authentic notice, scanning is most useful for:",
+    "options": [
+     "Pronouncing all words",
+     "Finding a specific deadline",
+     "Understanding the overall atmosphere only",
+     "Writing an essay"
+    ],
+    "correctIndex": 1
+   },
+   {
+    "prompt": "Which feedback best supports progress?",
+    "options": [
+     "Improve everything",
+     "Poor work",
+     "You confirmed the date; next practise checking the room type",
+     "Perfect forever"
+    ],
+    "correctIndex": 2
+   },
+   {
+    "prompt": "A teacher adapts the same problem-solving task with phrase cards for some learners and extra constraints for others. This is:",
+    "options": [
+     "Punishment",
+     "Differentiation",
+     "Grammar translation only",
+     "A summative certificate"
+    ],
+    "correctIndex": 1
+   },
+   {
+    "prompt": "How should a teacher handle specialised medical reception language in an ESP course?",
+    "options": [
+     "Teach diagnosis without expertise",
+     "Guarantee professional licensing",
+     "Use identifiable patient records",
+     "Teach relevant communication with fictional records and expert input when needed"
+    ],
+    "correctIndex": 3
+   },
+   {
+    "prompt": "A class has practised asking for help. Which assessment best demonstrates transfer?",
+    "options": [
+     "Read a glossary silently",
+     "Copy the model",
+     "A new role-play requiring learners to ask for help",
+     "Multiple choice about alphabet order"
+    ],
+    "correctIndex": 2
+   },
+   {
+    "prompt": "Which practice supports retention?",
+    "options": [
+     "Retrieve and use language at spaced intervals",
+     "Avoid revisiting language",
+     "Only grade at the end",
+     "Read once"
+    ],
+    "correctIndex": 0
+   },
+   {
+    "prompt": "What does intelligibility-focused pronunciation teaching prioritise?",
+    "options": [
+     "Ignoring every pronunciation issue",
+     "One mandatory accent",
+     "Understandable communication",
+     "Perfect imitation of the teacher"
+    ],
+    "correctIndex": 2
+   },
+   {
+    "prompt": "What evidence is required to claim completion of supervised teaching practice in this programme?",
+    "options": [
+     "Mentor-verified delivery and feedback records for the required sessions",
+     "Self-report alone",
+     "A quiz score",
+     "A peer rehearsal only"
+    ],
+    "correctIndex": 0
+   }
+  ]
+ }
+}
